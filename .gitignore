@@ -6,7 +6,11 @@ Desktop.ini
 # Editor / IDE
 .vscode/
 .idea/
-.claude/
+.claude/*
+!.claude/rules/
+!.claude/rules/**
+!.claude/skills/
+!.claude/skills/**
 *.sublime-project
 *.sublime-workspace
 
